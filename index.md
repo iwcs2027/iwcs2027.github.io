@@ -22,11 +22,11 @@ Important Dates:
 
 <br>
 
-
+<!--
 #News and Updates:
 #------
 #* 
-
+-->
 <!-- <br> -->
 
 <!-- <img src="hhu-logo.png" alt="HHU Logo" style="max-width: 45%; height: auto; display: block; margin-left: auto"> -->
