@@ -1,6 +1,6 @@
 Venue
 ====
-The conference will take place at <a href="https://www.hdu.hhu.de/en/" target="_blank" rel="noopener noreferrer">Haus der Universität</a>, in the city center of Düsseldorf. Despite the name, it is <strong>not</strong> located at the campus of the Heinrich Heine University Düsseldorf (which is in the south, far away from the city center).
+The conference will take place at the <a href="https://www.hdu.hhu.de/en/" target="_blank" rel="noopener noreferrer">University of Turin</a>, in the city center of Turin. 
 
 
-<img src="hdu.jpg" alt="HDU" style="max-width: 60%; height: auto; margin: auto; display: block;">
+<img src="aldo_moro.jpg" alt="Complesso Aldo Moro" style="max-width: 60%; height: auto; margin: auto; display: block;">

@@ -1,6 +1,9 @@
 Call For Papers
 ========
 
+Coming soon.
+
+<!--
 We invite paper submissions in all areas of computational semantics, in other words all computational aspects of meaning of natural language within written, spoken, signed, or multi-modal communication. Submissions are invited on these closely related areas:
 
 - design of meaning representations
@@ -63,13 +66,10 @@ IWCS 2025 does not have an anonymity period. However, we ask you to be reasonabl
 
 Papers that have been or will be submitted to other meetings or publications must indicate this at submission time. Authors of papers accepted for presentation at IWCS 2025 must notify the program chairs by the camera-ready deadline as to whether the paper will be presented. All accepted papers must be presented at the conference to appear in the proceedings. We will not accept for publication or presentation papers that overlap significantly in content or results with papers that will be (or have been) published elsewhere.
 <br>
-
+-->
 Important Dates:
 ---------------
 
 All dates are anywhere on earth.
 
-- **Paper submission:** ~~6 June 2025~~ ~~13 June 2025~~
-- **Notification of acceptance:** 1 August 2025
-- **Camera-ready due:** 22 August 2025
-
+- 
